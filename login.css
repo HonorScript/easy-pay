@@ -1,0 +1,110 @@
+body {
+    background: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)),
+    linear-gradient(135deg, #1a2a6c 0%, #b21f1f 50%, #fdbb2d 100%);
+    color: black;
+    overflow-x: hidden;
+    
+}
+.parent-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+.easy {
+    font-size: 40px;
+    font-weight: bold;
+    color: #4664da;
+    
+}
+.pay {
+  color: #fdbb2d;  
+}
+.email {
+    width: 300px;
+    height: 40px;
+    border-radius: 10px;
+    border: 0px solid #4664da;
+    margin-top: 10px;
+    font-size: 16px;
+    padding: 15px 20px; 
+}
+.email::placeholder {
+  opacity: 0.8;  
+}
+.email:focus {
+    background-color: white;
+    border-color: #ff6b35;
+    outline: none;
+    box-shadow: #1a2a6c 0 0 3px #b21f1f;
+}
+.password {
+    width: 300px;
+    height: 40px;
+    border-radius: 10px;
+    border: 0px solid #4664da;
+    margin-top: 10px;
+    font-size: 16px;
+    padding: 15px 20px;
+}
+.password::placeholder {
+  opacity: 0.8;  
+}
+.password:focus {
+    background-color: white;
+    border-color: #ff6b35;
+    outline: none;
+    box-shadow: #1a2a6c 0 0 3px #b21f1f;
+}
+.forget-password {
+    margin-left: 175px;
+    margin-top: 5px;
+}
+.forget-password a {
+    text-decoration: none;
+    color: #4664da;
+}
+#btn {
+    font-size: 20px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.btn a {
+    background: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)),
+    linear-gradient(135deg, #b21f1f 50%, #fdbb2d 100%);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 50px;
+    margin-top: 16px; 
+    text-decoration: none;
+    width: 130px;
+    color: white;
+    padding: 2px 5px;
+}
+.btn a:hover {
+    transform: translateY(-3px);
+}
+.dont {
+    margin-top: 90px;
+    color: white;
+    margin-bottom: 0;
+}
+.click {
+    margin-top: 0;
+}
+.click a {
+    text-decoration: none;
+    color: #4664da;
+}
+.cbn {
+    color: white;
+    margin-top: 0px;
+}
+.ndic {
+    color: #4664da;
+}

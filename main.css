@@ -1,0 +1,417 @@
+* {
+  margin: auto;
+  padding: auto;
+}
+p {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body {
+  background: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)),
+  linear-gradient(135deg, #1a2a6c 0%, #b21f1f 50%, #fdbb2d 100%);
+  color: ;
+  overflow-x: hidden;
+    
+}
+.parent-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 10vh;
+  color: white;
+}
+.navbar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 3px 6px;
+  gap: 47px;
+  margin-bottom: 0px;
+}
+.name-image {
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: center;
+gap: 7px;
+}
+.me {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.username {
+  font-size: 22px;
+}
+#dashboard {
+  background: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)),
+  linear-gradient(135deg, #b21f1f 50%, #fdbb2d 100%);
+  margin-top: 9px;
+  color: white;
+  margin-bottom: 0px;
+  border: none;
+  border-radius: 10px;
+  margin-top: 70px;
+}
+.available-history {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+  padding: 2px 9px;
+}
+.amount-add {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 130px;
+  padding: 2px 7px;
+
+}
+.amount {
+  padding-left: 17x;
+  margin-right: -30px;
+}
+#btn {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 13px;
+    
+}
+.btn a {
+  background: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)),
+  linear-gradient(135deg, #b21f1f 50%, #fdbb2d 100%);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 50px; 
+  text-decoration: none;
+  width: 120px;
+  color: white;
+  padding: 2px 5px;
+    
+}
+.btn a:hover {
+  transform: translateY(-3px);
+}
+.transaction-history {
+  margin-top: 10px;
+}
+.transaction-details {
+  display: flex;
+  align-items: center;
+  gap: 73px;
+  padding: px 7px;  
+}
+.history-1 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+#bonus {
+  margin-bottom: 0;
+}
+#amount {
+  margin-bottom: 0;
+}
+#img-history {
+  padding-bottom: 10px;
+  
+}
+#status {
+  background-color: #1a2a6c;
+  border-radius: 10px;
+  padding: 1px 7px;
+  color: white;
+}
+.transaction-details-2 {
+  display: flex;
+  align-items: center;
+  gap: 120px;
+  padding: px 7px;  
+}
+.history-2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  padding-bottom: 10px;
+}
+#bonus {
+  margin-bottom: 0;
+}
+#amount {
+  margin-bottom: 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+#img-history {
+  padding-bottom: 10px;
+  
+}
+.transfer-to {
+  margin-top: 10px;
+}
+.transfer-to-body {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 7px;
+  gap: 60px;
+}
+.other-feature {
+  margin-top: 7px; 
+}
+.other-feature-body {
+  padding: 3px 6px;
+}
+.airtime-data-betting-tv {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+#data {
+  padding-left: 10px;
+}
+#tv {
+  padding-left: 14px;
+}
+.financial-load-refer-other {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+}
+#refer-icon {
+  padding: 10px;
+}
+.special-bonus {
+  margin-top: 7px;
+}
+.sideplay-1{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: px;
+  gap: 50px;
+}
+.sideplay-2{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: px;
+  gap: 30px;
+}
+.sideplay-3{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: px;
+  gap: 30px;
+}
+#claim {
+    font-size: 18px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.claim a {
+    background: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)),
+    linear-gradient(135deg, #b21f1f 50%, #fdbb2d 100%);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 50px;
+    margin-top: 16px; 
+    text-decoration: none;
+    width: 80px;
+    color: white;
+    padding: 2px 5px;
+}
+#apply {
+    font-size: 18px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.apply a {
+    background: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)),
+    linear-gradient(135deg, #b21f1f 50%, #fdbb2d 100%);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 50px;
+    margin-top: 16px; 
+    text-decoration: none;
+    width: 70px;
+    color: white;
+    padding: 2px 5px;
+}
+#grab{
+    font-size: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.grab a {
+    background: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)),
+    linear-gradient(135deg, #b21f1f 50%, #fdbb2d 100%);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 50px;
+    margin-top: 16px; 
+    text-decoration: none;
+    width: 80px;
+    color: white;
+    padding: 2px 5px;
+}
+.ads {
+  margin-top: 7px;
+  margin-bottom: 65px;
+}
+.ads-card-body {
+  display: flex;
+  gap: 17px;
+  align-items: center;
+  justify-content: center;
+  padding-top: 30px;
+}
+#awoof {
+  margin-bottom: 0;
+  font-size: 15px;
+}
+#get {
+  font-size: 13px;
+  color: gray;
+}
+#img {
+  padding-bottom: 15px;
+}
+.fixed-bottom-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 6px;
+  gap: 60px;
+}
+.atm {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.iphone {
+   width: 50px;
+  height: 50px;
+}
+.ball {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.help {
+  display: flex;
+  gap: 12px;
+}
+#navbar-icon {
+  font-size:25px;
+  color: #1a2a6c;
+}
+#history-1-icon {
+  font-size: 20px;
+  padding-bottom: 15px;
+  color: #1a2a6c;
+}
+#history-2-icon {
+  font-size: 23px;
+  padding-bottom: 15px;
+  color: #1a2a6c;
+}
+#easypay-icon {
+  font-size: 23px;
+  padding-left: 29px;
+  color: #1a2a6c;
+}
+#bank-icon {
+  font-size: 23px;
+  padding-left: 18px;
+  color: #1a2a6c;
+}
+#withdraw-icon {
+    font-size: 23px;
+  padding-left: 18px;
+  color: #1a2a6c;
+}
+#airtime-icon {
+  font-size: 23px;
+  padding-left: 16px;
+  color: #1a2a6c;
+}
+#data-icon {
+  font-size: 23px;
+  padding-left: 5px;
+  color: #1a2a6c;
+}
+#betting-icon {
+  font-size: 23px;
+  padding-left: 10px;
+  color: #1a2a6c;
+}
+#tv-icon {
+  font-size: 23px;
+  padding-left: 10px;
+  color: #1a2a6c;
+}
+#financial-icon {
+  font-size: 23px;
+  padding-left: 20px;
+  color: #1a2a6c;
+}
+#loan-icon {
+  font-size: 23px;
+  padding-left: 1px;
+  color: #1a2a6c;
+}
+#refer-icon {
+  font-size: 24px;
+  padding-left: 1px;
+  color: #1a2a6c;
+}
+#other-icon {
+  font-size: 23px;
+  padding-left: 7px;
+  color: #1a2a6c;
+}
+#home-icon {
+  font-size: 23px;
+  padding-left: 7px;
+  color: #1a2a6c;
+}
+#finance-icon {
+  font-size: 23px;
+  padding-left: 15px;
+  color: #1a2a6c;
+}
+#card-icon {
+  font-size: 23px;
+  padding-left: 7px;
+  color: #1a2a6c;
+}
+#me-icon {
+  font-size: 23px;
+  padding-left: px;
+  color: #1a2a6c;
+}

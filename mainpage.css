@@ -1,0 +1,181 @@
+body {
+    background: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)),
+    linear-gradient(135deg, #1a2a6c 0%, #b21f1f 50%, #fdbb2d 100%);
+    min-height: 100vh;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+.parent-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: white;
+}
+.header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 180px;
+}
+.header-1 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.name {
+    margin-bottom: 0;
+}
+.welcome {
+    margin-top: 0;
+    color: #b21f1f;
+}
+.me {
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+    margin-top: -14px;
+}
+#bell {
+    font-size: 30px;
+    margin-top: 100px;
+}
+#dashboard {
+    background:
+    linear-gradient(135deg, #1a2a6c 0%, #b21f1f 50%, #fdbb2d 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-top: 15px;
+    padding: 7px 10px;
+    margin-bottom: 30px;
+}
+.balance-scan {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 10px;
+}
+.balance {
+    margin-bottom: 0;
+}
+.amount {
+    margin-top: 5px;
+}
+#card-body {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+#dollar {
+    font-size: 20px;
+    padding-left: 17px;  
+}
+#add-moneys {
+    font-size: 20px;
+    padding-left: 30px;
+
+}
+#send {
+   font-size: 20px;
+    padding-left: 6px;  
+}
+#recieve {
+    font-size: 20px;
+    padding-left: 20px;
+}
+#dashboard-2 {
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    margin-top: -15px;
+    padding: 0px 10px;
+    margin-bottom: 5px;
+}
+.other-services {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.other-1 {
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+#recharge {
+    padding-left: 18px;
+    font-size: 22px;
+    color: green;
+}
+#bill {
+    padding-left: 15px;
+    font-size: 22px;
+    color: green;
+}
+#bank {
+    padding-left: 18px;
+    font-size: 22px;
+    color: green;
+}
+#history {
+    padding-left: 18px;
+    font-size: 22px;
+    color: green;
+}
+#eletricity {
+    padding-left: 18px;
+    font-size: 22px;
+    color: green;
+}
+#movie {
+    padding-left: 15px;
+    font-size: 22px;
+    color: green;
+}
+#add-money {
+    padding-left: 21px;
+    font-size: 22px;
+    color: green;
+}
+#other {
+    padding-left: 11px;
+    font-size: 22px;
+    color: green;
+}
+.transcation {
+    display: flex;
+    flex-direction: row;
+}
+#btn {
+    font-size: 20px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.btn a {
+    background: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)),
+    linear-gradient(135deg, #b21f1f 50%, #fdbb2d 100%);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 50px;
+    margin-top: 16px; 
+    text-decoration: none;
+    width: 130px;
+    color: white;
+    padding: 2px 5px;
+    
+}.btn a:hover {
+    transform: translateY(-3px);
+}

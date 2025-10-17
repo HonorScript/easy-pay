@@ -1,0 +1,190 @@
+/* Footer social icons spacing */
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+#icon {
+    font-size: 2rem;
+    color: #b21f1f;
+    transition: color 0.2s;
+}
+#icon:hover {
+    color: #fdbb2d;
+}
+body {
+    background: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)),
+    linear-gradient(135deg,  #4664da 0%, #b21f1f 50%, #fdbb2d 100%);
+    min-height: 100vh;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+.logo-name {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 25px;
+
+}
+.logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.easy {
+    font-size: 23px;
+    font-weight: bold;
+    color: #4664da;
+}
+.pay {
+  color: #fdbb2d;  
+}
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    color: white;
+}
+.welcome {
+    font-size: 27px;
+    margin-top: 13px;
+    margin-bottom: 20px;
+    
+}
+.banking {
+    font-size: 35px;
+    margin-bottom: 0;
+    margin-top: 5px;
+}
+.easypay {
+    color: linear-gradient(135deg, #1a2a6c 0%, #b21f1f 50%, #fdbb2d 100%);
+}
+
+.money {
+    padding-left: 70px;
+}
+.btn-loading {
+    background: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)),
+    linear-gradient(135deg, #b21f1f 50%, #fdbb2d 100%);
+    padding: 10px 70px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 50px;
+    margin-bottom: 0;
+    
+}
+.btn-loading a {
+    text-decoration: none;
+    color: white;
+}
+.btn-loading:hover {
+    transform: translateY(-3px);
+}
+.why {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-top: 15px;
+}
+.reason {
+   padding-left: 40px;
+}
+.feature {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+.feature-icon {
+    font-size: 70px;
+    color: #4664da;
+    margin-top: 6px;
+    margin-bottom: 6px;
+    display: flex;
+    justify-content: center;
+}
+#feature-title {
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+
+}
+.get {
+    margin-top: 100px;
+}
+#card-title {
+  display: flex;
+  justify-content: center;
+  font-size: 25px;  
+  font-weight: bold;
+}
+#btn {
+    font-size: 20px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 80px;
+    
+}
+.btn a {
+    background: linear-gradient(rgba(0,0,0,0.10), rgba(0,0,0,0.10)),
+    linear-gradient(135deg, #b21f1f 50%, #fdbb2d 100%);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 50px;
+    margin-top: 16px; 
+    text-decoration: none;
+    width: 130px;
+    color: white;
+    padding: 2px 5px;
+
+}
+.btn a:hover {
+    transform: translateY(-3px);
+}
+.bank-icon {
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+#icon {
+    font-size: 30px;
+    gap: 15px;
+}
+#join {
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px;
+}
+.footer {
+    gap: 15px;
+}
+#feature-note {
+    font-size: 20px;
+}
+@media (max-width: 600px) {
+    .banking {
+        font-size: 26px;
+        font-weight: bold;
+        margin-bottom: 13px;
+    }
+    .welcome {
+        font-size: 18px;
+        padding-left: 7px;
+        padding-right: 7px;
+    }
+    .money {
+    padding-left: 3px;
+    }
+    .feature {
+        flex-direction: column;
+    }
+    
+}
